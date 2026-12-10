@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>مغامرة التأسيس الممتعة - أُفق أكاديمي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet" />
+<style>
+:root {
+--bg-sky: #eef7ff;
+--bg-mint: #f2fbf7;
+--card-bg: #ffffff;
+--primary: #2563eb;
+--primary-dark: #1d4ed8;
+--accent-amber: #f59e0b;
+--accent-rose: #e11d48;
+--accent-emerald: #10b981;
+--accent-purple: #7c3aed;
+--text-main: #0f172a;
+--text-muted: #475569;
+--border-soft: #dbeafe;
+--shadow-card: 0 12px 30px rgba(15, 23, 42, 0.08);
+--shadow-btn: 0 5px 0 rgba(15, 23, 42, 0.14);
+}
+
+• {
+box-sizing: border-box;
+touch-action: manipulation;
+-webkit-tap-highlight-color: transparent;
+}
+
+body {
+margin: 0;
+min-height: 100vh;
+font-family: 'Cairo', 'Tajawal', sans-serif;
+background: radial-gradient(circle at top right, #dbeafe 0%, var(--bg-sky) 42%, var(--bg-mint) 100%);
+color: var(--text-main);
+display: flex;
+justify-content: center;
+align-items: flex-start;
+padding: 16px 12px 40px;
+}
+
+.app-shell {
+width: 100%;
+max-width: 780px;
+background: rgba(255, 255, 255, 0.92);
+backdrop-filter: blur(8px);
+border: 2px solid var(--border-soft);
+border-radius: 28px;
+box-shadow: var(--shadow-card);
+padding: 20px 18px 26px;
+position: relative;
+overflow: hidden;
+}
+
+.top-bar {
+display: flex;
+flex-wrap: wrap;
